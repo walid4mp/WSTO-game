@@ -1,0 +1,6 @@
+{
+    "apiBaseUrl": "",
+    "onlineMultiplayerEnabled": false,
+    "voiceEnabled": false,
+    "maxPlayersPerMatch": 8
+}

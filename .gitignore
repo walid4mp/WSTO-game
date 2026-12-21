@@ -1,0 +1,28 @@
+# Unity generated
+CrazyBirdParty/[Ll]ibrary/
+CrazyBirdParty/[Tt]emp/
+CrazyBirdParty/[Oo]bj/
+CrazyBirdParty/[Bb]uild/
+CrazyBirdParty/[Bb]uilds/
+CrazyBirdParty/[Ll]ogs/
+CrazyBirdParty/[Uu]ser[Ss]ettings/
+CrazyBirdParty/[Mm]emoryCaptures/
+CrazyBirdParty/*.csproj
+CrazyBirdParty/*.sln
+CrazyBirdParty/*.unityproj
+CrazyBirdParty/.vs/
+CrazyBirdParty/.idea/
+*.apk
+*.aab
+*.keystore
+*.jks
+crashlytics-build.properties
+
+# Local verification output
+tools/verify/.out/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.ulf
